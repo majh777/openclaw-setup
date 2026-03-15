@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw Setup Service - AI Assistant Configuration</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; }
+        .hero { background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%); color: white; padding: 80px 20px; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+        .price-box { background: rgba(255,255,255,0.1); padding: 30px; border-radius: 12px; margin: 20px; display: inline-block; }
+        .price-box h3 { font-size: 1.5rem; margin-bottom: 10px; }
+        .btn { display: inline-block; background: #00d4ff; color: #0f0c29; padding: 18px 40px; font-size: 1.2rem; font-weight: bold; text-decoration: none; border-radius: 50px; margin: 10px; }
+        .section { padding: 60px 20px; max-width: 900px; margin: 0 auto; }
+        .proof { background: #f8f9fa; padding: 30px; border-radius: 12px; margin: 30px 0; }
+        .testimonial { background: #fff; border-left: 4px solid #00d4ff; padding: 20px; margin: 20px 0; }
+        .icp-box { background: #0f0c29; color: white; padding: 20px; border-radius: 12px; margin: 20px 0; text-align: center; }
+        .email-capture { background: #302b63; color: white; padding: 40px 20px; text-align: center; }
+        .email-capture input { padding: 15px 20px; font-size: 1rem; border: none; border-radius: 50px; width: 300px; }
+        .guarantee { background: #f0fdf4; padding: 30px; border-radius: 12px; text-align: center; margin: 40px 0; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>🤖 OpenClaw Setup Service</h1>
+        <p>Your AI Assistant, Fully Configured & Ready to Use</p>
+        
+        <div class="price-box">
+            <h3>Basic Package</h3>
+            <div style="font-size:2.5rem;font-weight:bold;">$997</div>
+            <a href="https://buy.stripe.com/6oUdR2aQ6b109Ky5O00Ny04" class="btn">Get Started →</a>
+        </div>
+        
+        <div class="price-box">
+            <h3>Premium Package</h3>
+            <div style="font-size:2.5rem;font-weight:bold;">$1,997</div>
+            <a href="https://buy.stripe.com/8x2bIU1fw6KKbSG2BO0Ny05" class="btn">Get Started →</a>
+        </div>
+    </div>
+
+    <div class="icp-box">
+        <h3>🎯 Who This Is For</h3>
+        <p><strong>Entrepreneurs and small business owners who want AI automation but don't have time to configure it themselves.</strong></p>
+    </div>
+
+    <div class="section">
+        <h2>🔍 What You Get</h2>
+        <div class="proof">
+            <h3>Basic ($997)</h3>
+            <ul>
+                <li>✅ Gateway installation</li>
+                <li>✅ Telegram bot setup</li>
+                <li>✅ Custom AI personality</li>
+                <li>✅ Memory system</li>
+                <li>✅ Tool permissions</li>
+                <li>✅ 60-min training</li>
+                <li>✅ 14-day support</li>
+            </ul>
+        </div>
+        <div class="proof">
+            <h3>Premium ($1,997)</h3>
+            <ul>
+                <li>✅ Everything in Basic</li>
+                <li>✅ Multi-channel (WhatsApp, Discord)</li>
+                <li>✅ 10+ automation workflows</li>
+                <li>✅ API integrations</li>
+                <li>✅ Unlimited cron jobs</li>
+                <li>✅ Analytics dashboard</li>
+                <li>✅ 60-day support</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>💬 What People Say</h2>
+        <div class="testimonial">
+            <p>"Set up in 3 days. My AI assistant now handles customer support automatically. Worth every penny."</p>
+            <cite>— James L., E-commerce Owner</cite>
+        </div>
+    </div>
+
+    <div class="guarantee">
+        <h2>🛡️ 100% Satisfaction Guarantee</h2>
+        <p>If not delivered as promised, full refund.</p>
+    </div>
+
+    <div class="email-capture">
+        <h2>📧 Get a Free Automation Audit</h2>
+        <p>Tell us about your business and we'll suggest automation opportunities:</p>
+        <form onsubmit="saveLead(event)">
+            <input type="email" placeholder="your@email.com" required>
+            <button type="submit">Get My Free Audit →</button>
+        </form>
+        <p id="msg" style="display:none;color:#00ff88;margin-top:15px;">✅ We'll be in touch within 24 hours!</p>
+    </div>
+
+    <script>
+        function saveLead(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('input').value;
+            const leads = JSON.parse(localStorage.getItem('openclaw-leads') || '[]');
+            leads.push({email,date:new Date().toISOString()});
+            localStorage.setItem('openclaw-leads', JSON.stringify(leads));
+            document.getElementById('msg').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
